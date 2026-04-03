@@ -1,8 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playwrite+IE:wght@100..400&display=swap');
+
 * {
   padding: 0;
   margin: 0;
   box-sizing: border-box;
-  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  font-family: "Caveat", cursive;
 }
 
 html, body {
@@ -20,16 +22,54 @@ div#root {
 .flex-container {
   height: 100%;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
 }
 
-.image-container {
-  height: 600px;
+.slider {
+  background-color: green;
+  color: white;
   width: 450px;
+  padding: 8px;
+  text-align: center;
+  font-size: 18px;
+  border-radius: 10px 10px 0 0;
+}
+
+.frame {
+  height: 800px;
+  width: 650px;
+  background-color: rgb(173, 87, 29);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+}
+
+.image-container {
+  height: 700px;
+  width: 550px;
+  background-color: rgb(212, 215, 218);
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 img {
   height: 600px;
   width: 450px;
+  border-radius: 7px;
+}
+
+.arrow {
+  height: 50px;
+  width: 50px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.arrow:hover {
+  color: rgb(221, 219, 219);
 }
